@@ -57,4 +57,4 @@ It also saves the visualization as `image_filter_result.png`.
 
 ## Author
 
-Your Name
+Alok Kumar Ranjan
